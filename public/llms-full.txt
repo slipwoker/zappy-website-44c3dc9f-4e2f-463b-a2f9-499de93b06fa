@@ -2,13 +2,13 @@
 
 A multi-category fashion and beauty brand offering a wide range of lifestyle products including perfumes, jewelry, makeup, cosmetics, shoes, clothing, bags, and sunglasses. The brand appears to be a comprehensive one-stop destination for style and beauty enthusiasts, covering both personal care and fashion accessories.
 
-Source: https://h-r-44c3dc9f.zappy5.app
+Source: https://example.com
 
 ---
 
 ## גלה עולם שלם של אופנה ויופי — H&amp;R
 
-URL: https://h-r-44c3dc9f.zappy5.app
+URL: https://example.com
 Description: מותג האופנה והיופי המוביל מחכה לך עם בשמים, תכשיטים, איפור, ביגוד ועוד. היכנסי עכשיו לשדרוג הסטייל שלך וקנייה קלה ומהירה.
 
 גלה עולם שלם של אופנה ויופי — H&R
@@ -637,7 +637,7 @@ H&R הוא הבית האולטימטיבי לכל מה שאת צריכה – מ�
 
 ## הצצה אל מאחורי הקלעים של המותג — H&amp;R
 
-URL: https://h-r-44c3dc9f.zappy5.app/brand-story
+URL: https://example.com/brand-story
 Description: מבשמים ועד תיקים: גלו איך H&amp;R הפך ליעד האולטימטיבי לחובבות סטייל. סיפור המותג שיגרום לכם להתאהב מחדש באופנה וביופי.
 
 הצצה אל מאחורי הקלעים של המותג — H&R
@@ -956,7 +956,7 @@ H&R נולדה מתוך אהבה עמוקה ליופי, לסטייל ולתחו�
 
 ## רעיונות ללוקים שיעשו לך את היום — H&amp;R
 
-URL: https://h-r-44c3dc9f.zappy5.app/style-inspiration
+URL: https://example.com/style-inspiration
 Description: מחפשת השראה? קבלי רעיונות ללוקים משוגעים עם תכשיטים, משקפיים ונעליים. לחצי כאן כדי לגלות איך להפוך כל הופעה לבלתי נשכחת.
 
 רעיונות ללוקים שיעשו לך את היום — H&R
@@ -1373,7 +1373,7 @@ Description: מחפשת השראה? קבלי רעיונות ללוקים משו�
 
 ## כל מה שרצית לדעת, במקום אחד — H&amp;R
 
-URL: https://h-r-44c3dc9f.zappy5.app/faq
+URL: https://example.com/faq
 Description: שאלות על משלוחים, החזרות או המוצרים הכי שווים? יש לנו את כל התשובות. כנסי עכשיו למדור השאלות הנפוצות וקבלי מענה מהיר ומדויק.
 
 כל מה שרצית לדעת, במקום אחד — H&R
@@ -1726,7 +1726,7 @@ H&R היא חנות כלבו אונליין מובילה בתחום האופנה
 
 ## דברו איתנו, אנחנו כאן בשבילכן — H&amp;R
 
-URL: https://h-r-44c3dc9f.zappy5.app/contact
+URL: https://example.com/contact
 Description: רוצה לשתף, להתייעץ או סתם להגיד היי? צרי איתנו קשר ונחזור אליך במהירות. צוות H&amp;R מחכה לשמוע ממך ולעזור בכל שאלה.
 
 דברו איתנו, אנחנו כאן בשבילכן — H&R
@@ -2126,7 +2126,7 @@ H&R היא הבית המעודן שלך לבשמים, תכשיטים, איפור
 
 ## מוצרים
 
-URL: https://h-r-44c3dc9f.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - H&R
 
 מוצרים - H&R
@@ -2484,7 +2484,7 @@ Description: המוצרים שלנו - H&R
 
 ## פרטי המוצר
 
-URL: https://h-r-44c3dc9f.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - H&R
 
 פרטי המוצר - H&R
@@ -2686,7 +2686,7 @@ Description: פרטי המוצר - H&R
 
 ## מוצרים
 
-URL: https://h-r-44c3dc9f.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - H&R
 
 מוצרים - H&R
@@ -2912,7 +2912,7 @@ Description: מוצרים - H&R
 
 ## מדיניות פרטיות
 
-URL: https://h-r-44c3dc9f.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -3180,7 +3180,7 @@ H&R ("החברה", "אנו", "שלנו") מחויבת להגן על פרטיות
 
 ## הצהרת נגישות
 
-URL: https://h-r-44c3dc9f.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -3457,7 +3457,7 @@ H&R מחויבת להנגיש את השירותים לכלל הציבור. אנ�
 
 ## תנאי שימוש
 
-URL: https://h-r-44c3dc9f.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -3753,7 +3753,7 @@ H&R מספקת Fashion & Beauty E-commerce דרך האתר. השירותים כ�
 
 ## תודה שפניתם אלינו
 
-URL: https://h-r-44c3dc9f.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: H&R - תודה שפניתם אלינו
 
 תודה שפניתם אלינו

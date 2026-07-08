@@ -7,53 +7,53 @@
 ## Pages
 
 ### בית
-https://h-r-44c3dc9f.zappy5.app
+https://example.com
 מותג האופנה והיופי המוביל מחכה לך עם בשמים, תכשיטים, איפור, ביגוד ועוד. היכנסי עכשיו לשדרוג הסטייל שלך וקנייה קלה ומהירה.
 
 ### הסיפור שלנו
-https://h-r-44c3dc9f.zappy5.app/brand-story
+https://example.com/brand-story
 מבשמים ועד תיקים: גלו איך H&amp;R הפך ליעד האולטימטיבי לחובבות סטייל. סיפור המותג שיגרום לכם להתאהב מחדש באופנה וביופי.
 
 ### השראה לעיצוב
-https://h-r-44c3dc9f.zappy5.app/style-inspiration
+https://example.com/style-inspiration
 מחפשת השראה? קבלי רעיונות ללוקים משוגעים עם תכשיטים, משקפיים ונעליים. לחצי כאן כדי לגלות איך להפוך כל הופעה לבלתי נשכחת.
 
 ### שאלות נפוצות
-https://h-r-44c3dc9f.zappy5.app/faq
+https://example.com/faq
 שאלות על משלוחים, החזרות או המוצרים הכי שווים? יש לנו את כל התשובות. כנסי עכשיו למדור השאלות הנפוצות וקבלי מענה מהיר ומדויק.
 
 ### צור קשר
-https://h-r-44c3dc9f.zappy5.app/contact
+https://example.com/contact
 רוצה לשתף, להתייעץ או סתם להגיד היי? צרי איתנו קשר ונחזור אליך במהירות. צוות H&amp;R מחכה לשמוע ממך ולעזור בכל שאלה.
 
 ### Products
-https://h-r-44c3dc9f.zappy5.app/products
+https://example.com/products
 המוצרים שלנו - H&R
 
 ### Product Detail
-https://h-r-44c3dc9f.zappy5.app/product/:slug
+https://example.com/product/:slug
 פרטי המוצר - H&R
 
 ### Category
-https://h-r-44c3dc9f.zappy5.app/category/:slug
+https://example.com/category/:slug
 מוצרים - H&R
 
 ### תודה שפניתם אלינו
-https://h-r-44c3dc9f.zappy5.app/thank-you
+https://example.com/thank-you
 H&R - תודה שפניתם אלינו
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://h-r-44c3dc9f.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://h-r-44c3dc9f.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://h-r-44c3dc9f.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -81,8 +81,8 @@ Fashion & Beauty E-commerce
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://h-r-44c3dc9f.zappy5.app/sitemap.xml
-- Robots: https://h-r-44c3dc9f.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://h-r-44c3dc9f.zappy5.app/llms-full.txt
-- Products (JSON): https://h-r-44c3dc9f.zappy5.app/products.json
-- Products (Google Merchant RSS): https://h-r-44c3dc9f.zappy5.app/product-feed.xml
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Products (JSON): https://example.com/products.json
+- Products (Google Merchant RSS): https://example.com/product-feed.xml
